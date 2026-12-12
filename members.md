@@ -1,4 +1,4 @@
 # team members :
 - mokeddem aicha (GitHub:@qamokeddem )
-- alem yasmine (GitHub:@ )
-- amira samar (GitHub:@ )
+- alem yasmine (GitHub:@3lytra )
+- amira samar (GitHub:@qasamar-png )
